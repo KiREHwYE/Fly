@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Allow cleartext for specific debug domains / IPs -->
+    <domain-config cleartextTrafficPermitted="true">
+        <!-- change to 10.0.2.2 or your host IP -->
+        <domain includeSubdomains="false">10.0.2.2</domain>
+    </domain-config>
+
+    <!-- Optional: default policy (deny cleartext by default) -->
+    <base-config cleartextTrafficPermitted="false" />
+</network-security-config>
